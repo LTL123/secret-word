@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puzzle Answer Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Unlock the Secret Word </h1>
+            <p>Unlock the secret word for saving the world</p>
+        </header>
+
+        <div class="puzzles-container">
+            <!-- Puzzle 1 -->
+            <div class="puzzle-card" id="puzzle-1">
+                <h2>Strange Shapes</h2>
+                <div class="input-group">
+                    <div class="digits-container" id="digits-container-1"></div>
+                    <button onclick="checkAnswer(1)">Check</button>
+                </div>
+                <div class="message" id="message-1"></div>
+            </div>
+
+            <!-- Puzzle 2 -->
+            <div class="puzzle-card" id="puzzle-2">
+                <h2>6x6 Squares</h2>
+                <div class="input-group">
+                    <div class="digits-container" id="digits-container-2"></div>
+                    <button onclick="checkAnswer(2)">Check</button>
+                </div>
+                <div class="message" id="message-2"></div>
+            </div>
+
+            <!-- Puzzle 3 -->
+            <div class="puzzle-card" id="puzzle-3">
+                <h2>Sum to 34</h2>
+                <div class="input-group">
+                    <div class="digits-container" id="digits-container-3"></div>
+                    <button onclick="checkAnswer(3)">Check</button>
+                </div>
+                <div class="message" id="message-3"></div>
+            </div>
+
+            <!-- Puzzle 4 -->
+            <div class="puzzle-card" id="puzzle-4">
+                <h2>Division</h2>
+                <div class="input-group">
+                    <div class="digits-container" id="digits-container-4"></div>
+                    <button onclick="checkAnswer(4)">Check</button>
+                </div>
+                <div class="message" id="message-4"></div>
+            </div>
+
+            <!-- Puzzle 5 -->
+            <div class="puzzle-card" id="puzzle-5">
+                <h2>Clocks</h2>
+                <div class="input-group">
+                    <div class="digits-container" id="digits-container-5"></div>
+                    <button onclick="checkAnswer(5)">Check</button>
+                </div>
+                <div class="message" id="message-5"></div>
+            </div>
+
+            <!-- Puzzle 6 -->
+            <div class="puzzle-card" id="puzzle-6">
+                <h2>Black and Red Grids</h2>
+                <div class="input-group">
+                    <div class="digits-container" id="digits-container-6"></div>
+                    <button onclick="checkAnswer(6)">Check</button>
+                </div>
+                <div class="message" id="message-6"></div>
+            </div>
+        </div>
+
+        <div class="final-challenge" id="final-challenge">
+            <h2>🔐 Final Challenge</h2>
+            <p>Enter the secret word to unlock the final message:</p>
+            <div class="input-group">
+                <div class="digits-container" id="secret-word-container"></div>
+                <button onclick="checkSecretWord()">Unlock</button>
+            </div>
+            <div class="message" id="secret-message"></div>
+        </div>
+
+        <div class="grand-finale" id="grand-finale" style="display: none;">
+            <h2>🌟 Mission Accomplished! 🌟</h2>
+            <div class="encouragement-card">
+                <p class="english-text">
+                    "Success is no accident. It is hard work, perseverance, learning, studying, sacrifice and most of all, love of what you are doing or learning to do." <br><br>
+                    With the spirit of perseverance, you can save the world from being controlled by AI and robots! Your unique human creativity is the key. Keep exploring, never give up, and always embrace the joy of problem-solving!
+                </p>
+                <hr>
+                <p class="chinese-text">
+                    “成功绝非偶然。它是努力工作、坚持不懈、学习、研究、牺牲，最重要的是，热爱你正在做或正在学习的事情。”<br><br>
+                    凭借坚韧不拔的精神，你可以拯救世界免受人工智能和机器人的控制！你独特的人类创造力是关键。请继续探索，永不言弃，享受解决问题的乐趣！
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div id="video-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeVideo()">&times;</span>
+            <h2>🎥 Message from the Future</h2>
+            <video width="100%" controls autoplay>
+                <source src="future-message.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
